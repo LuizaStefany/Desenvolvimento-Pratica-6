@@ -6,7 +6,8 @@ Nome: Luiza Stefany Romão Da Silva
 
 Matricula: 899094
 
-Proposta de projeto escolhida: Temas e Conteúdos Associados Breve descrição sobre seu projeto: O projeto consiste no desenvolvimento de uma aplicação web chamada GameVerse, voltada para o universo gamer. A plataforma tem como objetivo reunir informações sobre diferentes jogos, incluindo personagens, builds recomendadas e dicas estratégicas. O usuário poderá navegar entre jogos e acessar conteúdos associados, como melhores equipamentos, habilidades e funções de cada personagem.
+Proposta de projeto escolhida: Temas e Conteúdos Associados 
+Breve descrição sobre seu projeto: O projeto consiste no desenvolvimento de uma aplicação web chamada GameVerse, voltada para o universo gamer. A plataforma tem como objetivo reunir informações sobre diferentes jogos, incluindo personagens, builds recomendadas e dicas estratégicas. O usuário poderá navegar entre jogos e acessar conteúdos associados, como melhores equipamentos, habilidades e funções de cada personagem.
 
 Print do(s) wireframe(s) criado
 
